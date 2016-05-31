@@ -10,42 +10,50 @@
 
 ## DEFAULT STYLE PROGRAMMING
 ### SUMÁRIO
-1. [Convenções de nomenclatura](#head1)
-2. [Indentação](#head2)
-3. [Organização dos arquivos](#head3)
+1. [Convenções de nomenclatura](#head1)<br />
+2. [Indentação](#head2)<br />
+3. [Organização dos arquivos](#head3)<br />
 3.1 [Arquivos de origem Java](#head4)<br />
 3.1.1 [Começando Comentários](#head5)<br /> 
 3.1.2 [Pacotes e Importação](#head6)<br />
-4. [Comentários](#head7)
+4. [Comentários](#head7)<br />
 4.1 [Bloco Comentários](#head8)<br />
 4.2 [Comentários em linha única](#head9)<br />
 4.3 [Comentários finais](#head10)<br />
 4.4 [Comentários no fim da linha](#head11)<br />
 4.5 [Comentários de documentação](#head12)<br />
-5. [Declarações](#head13)
+5. [Declarações](#head13)<br />
 5.1 [Número por linha](#head14)<br />
 5.2 [Inicialização](#head15)<br />
 5.3 [Colocação](#head16)<br />
 5.4 [Classe e Interface de declarações](#head17)<br />
-6. [Instruções](#head18)
-6.1 [Demonstrações Simples](#head19) 
-6.2 [Instruções Compostas](#head20) 
-6.3 [Return](#head21) 
-6.4 [If, if-else, if else-if else](#head22) 
-6.5 [Instruções for](#head23) 
-6.6 [Instruções while](#head24) 
-6.7 [Instruções de-while](#head25) 
-6.8 [Instruções switch](#head26) 
-6.9 [Instruções try-catch](#head27) 
-7. [Espaços em branco](#head28)
-7.1 [Linhas em branco](#head29) 
-7.2 [Espaços em Branco](#head30) 
+6. [Instruções](#head18)<br />
+6.1 [Demonstrações Simples](#head19)<br />
+6.2 [Instruções Compostas](#head20)<br />
+6.3 [Return](#head21)<br />
+6.4 [If, if-else, if else-if else](#head22)<br />
+6.5 [Instruções for](#head23)<br />
+6.6 [Instruções while](#head24)<br />
+6.7 [Instruções de-while](#head25)<br />
+6.8 [Instruções switch](#head26)<br />
+6.9 [Instruções try-catch](#head27)<br />
+7. [Espaços em branco](#head28)<br />
+7.1 [Linhas em branco](#head29)<br /> 
+7.2 [Espaços em Branco](#head30)<br />
 
 <a name="head1"></a>
 ### 1. CONVENÇÕES DE NOMENCLATURA:
 ###### [Summary](#summary1)
-
 Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-os mais fáceis de ler. Eles também podem dar informação sobre a função de identificador, por exemplo, quando quer se tratar de uma constante, pacote, ou classe que podem ser úteis para a compreensão do código.
+
+DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
+-------------------- | ---------------------- | --------
+Packages             |
+O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller;
+
+package com.gppmds.tra.temremdioa.model;
+
+
 
 <a name="head2"></a>
 ### 2. INDENTAÇÃO:
@@ -80,15 +88,15 @@ Todos os arquivos de origem deve começar com um comentário usando "//" que lis
 
 **Example:**
 ```Java
-//
-// Classname
-// 
-// Version information
-// 
-// Date
-//
-// Copyright notice
-//
+/*
+ * Classname
+ * 
+ * Version information
+ *
+ * Date
+ * 
+ * Copyright notice
+ */
 ```
 
 <a name="head6"></a>
