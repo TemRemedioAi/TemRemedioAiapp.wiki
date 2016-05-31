@@ -47,12 +47,20 @@
 
 <a name="head3.1"></a>
 #### 3.1 Arquivos de origem Java:
-###### [Summary](#summary3.1)
+Cada arquivo de origem Java contém uma única classe pública ou interface. Quando as classes privadas e interfaces estão associados a uma classe pública, você pode colocá-los no mesmo arquivo de origem como a classe pública. A classe pública deve ser a primeira classe ou interface no arquivo. Os arquivos de origem Java devem ter a seguinte ordenação:
+
+* Começando comentários;
+* Pacote e declarações de importação;
+* Declarações de classe e de interface.
 
 <a name="head3.1.1"></a>
 #### 3.1.1 Começando Comentários:
-###### [Summary](#summary3.1.1)
+Todos os arquivos de origem deve começar com um comentário c-style que lista o nome da classe, informações sobre a versão, a data eo aviso de direitos autorais:
 
+**Example:**
+```c++
+void load(const string &name);
+```
 <a name="head4"></a>
 ### 4. Comentários:
 ###### [Summary](#summary4)
