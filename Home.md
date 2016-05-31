@@ -13,20 +13,20 @@
 1. [Convenções de nomenclatura](#head1)
 2. [Indentação](#head2)
 3. [Organização dos arquivos](#head3)
-3.1 [Arquivos de origem Java](#head4) 
-3.1.1 [Começando Comentários](#head5) 
-3.1.2 [Pacotes e Importação](#head6) 
+3.1 [Arquivos de origem Java](#head4)<br />
+3.1.1 [Começando Comentários](#head5)<br /> 
+3.1.2 [Pacotes e Importação](#head6)<br />
 4. [Comentários](#head7)
-4.1 [Bloco Comentários](#head8) 
-4.2 [Comentários em linha única](#head9) 
-4.3 [Comentários finais](#head10) 
-4.4 [Comentários no fim da linha](#head11) 
-4.5 [Comentários de documentação](#head12) 
+4.1 [Bloco Comentários](#head8)<br />
+4.2 [Comentários em linha única](#head9)<br />
+4.3 [Comentários finais](#head10)<br />
+4.4 [Comentários no fim da linha](#head11)<br />
+4.5 [Comentários de documentação](#head12)<br />
 5. [Declarações](#head13)
-5.1 [Número por linha](#head14) 
-5.2 [Inicialização](#head15) 
-5.3 [Colocação](#head16) 
-5.4 [Classe e Interface de declarações](#head17) 
+5.1 [Número por linha](#head14)<br />
+5.2 [Inicialização](#head15)<br />
+5.3 [Colocação](#head16)<br />
+5.4 [Classe e Interface de declarações](#head17)<br />
 6. [Instruções](#head18)
 6.1 [Demonstrações Simples](#head19) 
 6.2 [Instruções Compostas](#head20) 
