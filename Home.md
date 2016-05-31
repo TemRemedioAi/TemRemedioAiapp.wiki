@@ -44,7 +44,7 @@
 <a name="head1"></a>
 ### 1. CONVENÇÕES DE NOMENCLATURA:
 ###### [Summary](#summary1)
-Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-os mais fáceis de ler. Eles também podem dar informação sobre a função de identificador, por exemplo, quando quer se tratar de uma constante, pacote, ou classe que podem ser úteis para a compreensão do código.
+<p>Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-os mais fáceis de ler. Eles também podem dar informação sobre a função de identificador, por exemplo, quando quer se tratar de uma constante, pacote, ou classe que podem ser úteis para a compreensão do código.</p>
 
 DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
 :--------------------: | :----------------------: | :--------:
@@ -71,12 +71,12 @@ Constants | Os nomes de variáveis declaradas constantes de classe e de constant
 ### 3. ORGANIZAÇÃO DOS ARQUIVOS:
 ###### [Summary](#summary3)
 
-Um arquivo consiste de seções que devem ser separados por linhas em branco e um comentário opcional que identifica cada seção.
-Arquivos de comprimento superior a 2000 linhas são complicados e devem ser evitados.
+<p>Um arquivo consiste de seções que devem ser separados por linhas em branco e um comentário opcional que identifica cada seção.</p>
+<p>Arquivos de comprimento superior a 2000 linhas são complicados e devem ser evitados.</p>
 
 <a name="head4"></a>
 #### 3.1 Arquivos de origem Java:
-Cada arquivo de origem Java contém uma única classe pública ou interface. Quando as classes privadas e interfaces estão associados a uma classe pública, você pode colocá-los no mesmo arquivo de origem como a classe pública. A classe pública deve ser a primeira classe ou interface no arquivo. Os arquivos de origem Java devem ter a seguinte ordenação:
+<p>Cada arquivo de origem Java contém uma única classe pública ou interface. Quando as classes privadas e interfaces estão associados a uma classe pública, você pode colocá-los no mesmo arquivo de origem como a classe pública. A classe pública deve ser a primeira classe ou interface no arquivo. Os arquivos de origem Java devem ter a seguinte ordenação:</p>
 
 * Começando comentários;
 * Pacote e declarações de importação;
@@ -84,8 +84,7 @@ Cada arquivo de origem Java contém uma única classe pública ou interface. Qua
 
 <a name="head5"></a>
 #### 3.1.1 Começando Comentários:
-Todos os arquivos de origem deve começar com um comentário usando "//" que lista o nome da classe, informações sobre a versão, a data e o aviso de direitos autorais:
-
+<p>Todos os arquivos de origem deve começar com um comentário c-style que lista o nome da classe, informações sobre a versão, a data eo aviso de direitos autorais:</p>
 **Example:**
 ```Java
 /*
