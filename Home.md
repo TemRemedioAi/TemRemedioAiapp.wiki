@@ -1,4 +1,4 @@
-#Tem Remédio Aí - Stylesheet
+#Tem Remédio Aí - Folha de estilo
 
 <a name="summary1"></a>
 <a name="summary2"></a>
@@ -85,7 +85,8 @@ Constants | Os nomes de variáveis declaradas constantes de classe e de constant
 <a name="head5"></a>
 #### 3.1.1 Começando Comentários:
 <p>Todos os arquivos de origem deve começar com um comentário c-style que lista o nome da classe, informações sobre a versão, a data eo aviso de direitos autorais:</p>
-**Example:**
+
+**Exemplo:**
 ```Java
 /*
  * Classname
@@ -100,9 +101,9 @@ Constants | Os nomes de variáveis declaradas constantes de classe e de constant
 
 <a name="head6"></a>
 #### 3.1.2 Pacotes e Importação:
-A primeira linha não-comentário da maioria dos arquivos de origem Java é uma declaração pacote. Depois disso, as declarações de importação podem seguir. Por exemplo:
+<p>A primeira linha não-comentário da maioria dos arquivos de origem Java é uma declaração pacote. Depois disso, as declarações de importação podem seguir. Por exemplo:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 package com.gppmds.tra.temremdioa.model;
 
@@ -114,23 +115,23 @@ import com.parse.ParseQuery;
 <a name="head7"></a>
 ### 4. Comentários:
 ###### [Summary](#summary4)
- Programas em Java podem ter dois tipos de comentários: comentários de implementação e comentários de documentação. Os comentários de implementação são aqueles encontrados em C ++, que são delimitados por /*...*/, e //. Os comentários de documentação (conhecido como "comentários doc") são Java-somente, e são delimitadas por /**...*/. Comentários de documentação podem ser extraídos para arquivos HTML usando a ferramenta javadoc.
- Os comentários de implementação são destinadas para comentar a código ou para comentários sobre a implementação particular. Comentários de documentação são destinadas a descrever a especificação do código, de uma perspectiva livre de implementação. para ser lido por desenvolvedores que pode não necessariamente têm o código-fonte em mãos.
- Os comentários devem ser usados ​​para dar uma visão geral do código e fornecer informações adicionais que não está prontamente disponível no próprio código. Os comentários devem conter apenas informações que é relevante para a leitura e compreensão do programa. Por exemplo, informações sobre como o pacote correspondente é construída ou em qual diretório ele reside não deve ser incluído como um comentário.
- Nota: A frequência dos comentários às vezes reflete má qualidade do código. Quando você se sentir compelido a adicionar um comentário, considere reescrever o código para torná-lo mais claro.
+<p>Programas em Java podem ter dois tipos de comentários: comentários de implementação e comentários de documentação. Os comentários de implementação são aqueles encontrados em C ++, que são delimitados por /*...*/, e //. Os comentários de documentação (conhecido como "comentários doc") são Java-somente, e são delimitadas por /**...*/. 
+<p>Comentários de documentação podem ser extraídos para arquivos HTML usando a ferramenta javadoc</p> Os comentários de implementação são destinadas para comentar a código ou para comentários sobre a implementação particular. Comentários de documentação são destinadas a descrever a especificação do código, de uma perspectiva livre de implementação. para ser lido por desenvolvedores que pode não necessariamente têm o código-fonte em mãos.</p>
+<p>Os comentários devem ser usados ​​para dar uma visão geral do código e fornecer informações adicionais que não está prontamente disponível no próprio código. Os comentários devem conter apenas informações que é relevante para a leitura e compreensão do programa. Por exemplo, informações sobre como o pacote correspondente é construída ou em qual diretório ele reside não deve ser incluído como um comentário.</p>
+<p>Nota: A frequência dos comentários às vezes reflete má qualidade do código. Quando você se sentir compelido a adicionar um comentário, considere reescrever o código para torná-lo mais claro.</p>
 
 * Comentários não devem ser colocados em grandes caixas desenhadas com asteriscos ou outros caracteres;
 * Comentários nunca deve incluir caracteres especiais, como de avanço e de retrocesso;
 
- Os programas podem ter quatro estilos de comentários de implementação: bloco, de uma única linha, à direita, e de fim-de-linha.
+<p>Os programas podem ter quatro estilos de comentários de implementação: bloco, de uma única linha, à direita, e de fim-de-linha.</p>
 
 <a name="head8"></a>
 #### 4.1 Bloco Comentários:
- Comentários de bloco são usados para fornecer descrições de arquivos, métodos, estruturas de dados e algoritmos. Comentários de bloco pode ser utilizada no início de cada ficheiro e antes de cada método. Eles também podem ser utilizados em outros locais, tais como dentro de métodos. Comentários de bloco dentro de uma função ou método deve ser recuado para o mesmo nível que o código que descrevem.
+<p>Comentários de bloco são usados para fornecer descrições de arquivos, métodos, estruturas de dados e algoritmos. Comentários de bloco pode ser utilizada no início de cada ficheiro e antes de cada método. Eles também podem ser utilizados em outros locais, tais como dentro de métodos. Comentários de bloco dentro de uma função ou método deve ser recuado para o mesmo nível que o código que descrevem.</p>
 
 * Um bloco de comentário deve ser precedida por uma linha em branco para separá-lo do resto do código.
 
-**Example:**
+**Exemplo:**
 ```Java
 // Medicine.java to define Remedio
 // Used to get data of medicine from Parse
@@ -138,9 +139,9 @@ import com.parse.ParseQuery;
 
 <a name="head9"></a>
 #### 4.2 Comentários em linha única
- Comentários curtos podem aparecer em uma única linha recuado ao nível do código que se segue. Se um comentário não pode ser escrito em uma única linha, ele deve seguir o bloco de comentário formato. Um comentário de uma única linha deve ser precedida por uma linha em branco. Aqui está um exemplo de um comentário de uma única linha no código Java:
+<p>Comentários curtos podem aparecer em uma única linha recuado ao nível do código que se segue. Se um comentário não pode ser escrito em uma única linha, ele deve seguir o bloco de comentário formato. Um comentário de uma única linha deve ser precedida por uma linha em branco. Aqui está um exemplo de um comentário de uma única linha no código Java:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 // Obtain the SupportMapFragment and get notified when the map is ready to be used
 MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.map);
@@ -148,9 +149,9 @@ mapFragment.getMapAsync(this);
 ```
 <a name="head10"></a>
 #### 4.3 Comentários finais:
- Comentários muito curtos podem aparecer na mesma linha que o código que descrevem, mas deve ser deslocado longe o suficiente para separá-los a partir das declarações. Se mais de um breve comentário aparece em um pedaço de código, todos eles devem ser recuado para a mesma configuração. Aqui está um exemplo de um comentário à direita no código Java:
+<p>Comentários muito curtos podem aparecer na mesma linha que o código que descrevem, mas deve ser deslocado longe o suficiente para separá-los a partir das declarações. Se mais de um breve comentário aparece em um pedaço de código, todos eles devem ser recuado para a mesma configuração. Aqui está um exemplo de um comentário à direita no código Java:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 if (a == 2) {
     return TRUE;            /* special case */
@@ -160,9 +161,9 @@ if (a == 2) {
 ```
 <a name="head11"></a>
 #### 4.4 Comentários no fim da linha:
- O “//” delimitador de comentário pode comentar uma linha completa ou apenas uma linha parcial. Ele deve ser usado em várias linhas consecutivas para comentários de texto e ele pode ser utilizado em várias linhas consecutivas para comentar a secções de código. Exemplos:
+<p>O “//” delimitador de comentário pode comentar uma linha completa ou apenas uma linha parcial. Ele deve ser usado em várias linhas consecutivas para comentários de texto e ele pode ser utilizado em várias linhas consecutivas para comentar a secções de código. Exemplos:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 if (foo > 1) {
 
@@ -183,18 +184,18 @@ else {
 ```
 <a name="head12"></a>
 #### 4.5 Comentários de documentação:
- Comentários de documentação descrevem classes Java, interfaces, construtores, métodos e campos. Cada comentário doc é definido dentro dos delimitadores de comentários /**...*/, com um comentário por classe, interface ou membro. Este comentário deve aparecer imediatamente antes da declaração:
+<p>Comentários de documentação descrevem classes Java, interfaces, construtores, métodos e campos. Cada comentário doc é definido dentro dos delimitadores de comentários /**...*/, com um comentário por classe, interface ou membro. Este comentário deve aparecer imediatamente antes da declaração:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 /**
 * getMedicineSESCode get the medicine code in "Secretaria de Estado de Saúde"
 * @return string representing code of medicine
 */
 ```
- Observe que as classes de nível superior e interfaces não são recuadas, enquanto os seus membros são. A primeira linha de comentário doc (/ **) para as classes e interfaces não é recuado; subsequentes doc linhas de comentário, cada um tem um espaço de recuo (para alinhar verticalmente os asteriscos). Membros, incluindo construtores, tem 4 espaços para a primeira linha de comentário doc e 5 lugares seguintes.
- Se você precisa dar informações sobre uma classe, interface, variável ou método que não é apropriado para a documentação, use um bloco de comentário implementação (ver seção 5.1) ou de linha única (ver seção 5.2) comentário imediatamente após a declaração. Por exemplo, detalhes sobre a implementação de uma classe deve ir em tal comentário em bloco aplicação com base na declaração de classe, não no comentário de classe doc.
-Comentários de documentação não deve ser posicionada dentro de um bloco método ou construtor definição, porque a documentação associados Java comenta com a primeira declaração após o comentário.
+<p>Observe que as classes de nível superior e interfaces não são recuadas, enquanto os seus membros são. A primeira linha de comentário doc (/ **) para as classes e interfaces não é recuado; subsequentes doc linhas de comentário, cada um tem um espaço de recuo (para alinhar verticalmente os asteriscos). Membros, incluindo construtores, tem 4 espaços para a primeira linha de comentário doc e 5 lugares seguintes.</p>
+<p>Se você precisa dar informações sobre uma classe, interface, variável ou método que não é apropriado para a documentação, use um bloco de comentário implementação (ver seção 5.1) ou de linha única (ver seção 5.2) comentário imediatamente após a declaração. Por exemplo, detalhes sobre a implementação de uma classe deve ir em tal comentário em bloco aplicação com base na declaração de classe, não no comentário de classe doc.</p>
+<p>Comentários de documentação não deve ser posicionada dentro de um bloco método ou construtor definição, porque a documentação associados Java comenta com a primeira declaração após o comentário.</p>
 
 <a name="head13"></a>
 ### 5. Declarações:
@@ -202,13 +203,13 @@ Comentários de documentação não deve ser posicionada dentro de um bloco mét
 
 <a name="head14"></a>
 #### 5.1 Número por linha:
- Uma declaração por linha é recomendado, uma vez que incentiva a comentar. Não coloque tipos diferentes na mesma linha. 
+<p>Uma declaração por linha é recomendado, uma vez que incentiva a comentar. Não coloque tipos diferentes na mesma linha.</p>
 
 <a name="head15"></a>
 #### 5.2 Inicialização:
- Tente inicializar variáveis locais onde eles são declarados. A única razão para não inicializar uma variável onde é declarada é se o valor inicial depende de alguma computação ocorrendo em primeiro lugar.
+<p>Tente inicializar variáveis locais onde eles são declarados. A única razão para não inicializar uma variável onde é declarada é se o valor inicial depende de alguma computação ocorrendo em primeiro lugar.</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 int finalHeight = expandLayout.getHeight();
 int value = (Integer) valueAnimator.getAnimatedValue();
@@ -218,9 +219,9 @@ int finalHeight, value;    // EVITE
 
 <a name="head16"></a>
 #### 5.3 Colocação:
- Coloque declarações apenas no início de blocos. (Um bloco é qualquer código entre chaves "{" e "}".) Não espere para declarar variáveis até a sua primeira utilização; pode confundir o programador incautos e dificultar a portabilidade de código dentro do escopo.
+<p>Coloque declarações apenas no início de blocos. (Um bloco é qualquer código entre chaves "{" e "}".) Não espere para declarar variáveis até a sua primeira utilização; pode confundir o programador incautos e dificultar a portabilidade de código dentro do escopo.</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 if(constraint != null && constraint.length() > 0) {
    constraint = constraint.toString().toUpperCase();
@@ -240,14 +241,14 @@ if(constraint != null && constraint.length() > 0) {
 ````
 <a name="head17"></a>
 #### 5.4 Classe e Interface de declarações:
-Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
+<p>Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:</p>
 
-Não há espaço entre um nome do método e o parêntese "(" começando sua lista de parâmetros;
-Os métodos são separados por uma linha em branco;
-Abrir chave "{" aparece no final da mesma linha que o comando de declaração;
-Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{".
+* Não há espaço entre um nome do método e o parêntese "(" começando sua lista de parâmetros;
+* Os métodos são separados por uma linha em branco;
+* Abrir chave "{" aparece no final da mesma linha que o comando de declaração;
+* Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{".
 
-**Example:**
+**Exemplo:**
 ```Java
 public class AboutActivity extends AppCompatActivity {
 
@@ -265,9 +266,9 @@ public class AboutActivity extends AppCompatActivity {
 
 <a name="head19"></a>
 #### 6.1 Demonstrações Simples:
-Cada linha deve conter no máximo um comunicado. Exemplo:
+<p>Cada linha deve conter no máximo um comunicado.</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 argv ++;             // correto
 argc--;             // correto
@@ -276,16 +277,16 @@ argv ++; argc--;     // EVITAR!
 
 <a name="head20"></a>
 #### 6.2 Instruções Compostas:
-Instruções compostas são declarações que contêm listas de instruções entre chaves "{ }". 
-As demonstrações fechados deve ser recuado um nível mais do que a instrução composta.
-A chave de abertura deve estar na extremidade da linha que começa a instrução composto; a chave de fechamento deve começar uma linha e ser recuado para o início da instrução composta.
-As chaves são usadas em torno de todas as declarações, até mesmo declarações individuais, quando eles fazem parte de uma estrutura de controle, como uma instrução “if-else” ou “for”. 
+* Instruções compostas são declarações que contêm listas de instruções entre chaves "{ }";
+* As demonstrações fechados deve ser recuado um nível mais do que a instrução composta;
+* A chave de abertura deve estar na extremidade da linha que começa a instrução composto; a chave de fechamento deve começar uma linha e ser recuado para o início da instrução composta;
+* As chaves são usadas em torno de todas as declarações, até mesmo declarações individuais, quando eles fazem parte de uma estrutura de controle, como uma instrução “if-else” ou “for”. 
 
 <a name="head21"></a>
 #### 6.3 Return:
-A instrução de return com um valor não deve usar parênteses, a menos que eles fazem o valor de retorno mais evidente de alguma forma. Exemplo:
+<p>A instrução de return com um valor não deve usar parênteses, a menos que eles fazem o valor de retorno mais evidente de alguma forma.</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 return null;
 return filter;
@@ -294,9 +295,9 @@ return super.onOptionsItemSelected(item);
 
 <a name="head22"></a>
 #### 6.4 If, if-else, if else-if else:
-As instruções if-else devem ter as seguintes formas:
+<p>As instruções if-else devem ter as seguintes formas:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 if (condition) {
     statements;
@@ -320,7 +321,7 @@ if (condition)    // EVITE OMITIR AS CHAVES { }
     statement;
 ````
 
-**Example:**
+**Exemplo:**
 ```Java
 if (expandLayout.getVisibility() == View.GONE) {
    Log.i("LOG", "Expand Click");
@@ -332,7 +333,7 @@ if (expandLayout.getVisibility() == View.GONE) {
 ````
 * Comportamento default (nothing to do):
 
-**Example:**
+**Exemplo:**
 ```Java
 if(filter == null) {
    filter = new FilterSearchMedicine(filterDataMedicine, this );
@@ -342,9 +343,9 @@ if(filter == null) {
 ````
 <a name="head23"></a>
 #### 6.5 Instruções for:
- A instrução for deve ter a seguinte forma:
+<p> A instrução for deve ter a seguinte forma:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 for(int i = 0; i < attentionLevelFilters.length; i++) {
    Log.i("CLAUS WHERE", "Nível de atenção da UBS " + i + ": " + attentionLevelFilters[i]);
@@ -352,9 +353,9 @@ for(int i = 0; i < attentionLevelFilters.length; i++) {
 ````
 <a name="head24"></a>
 #### 6.6. Instruções while:
-A instrução while deve ter a seguinte forma:
+<p>A instrução while deve ter a seguinte forma:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 while (condition) {
     statements;
@@ -362,9 +363,9 @@ while (condition) {
 ````
 <a name="head25"></a>
 #### 6.7. Instruções de-while:
-A instrução do-while deve ter a seguinte forma:
+<p>A instrução do-while deve ter a seguinte forma:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 do {
     statements;
@@ -373,9 +374,9 @@ do {
 
 <a name="head26"></a>
 #### 6.8. Instruções switch:
-A instrução switch deve ter a seguinte forma:
+<p>A instrução switch deve ter a seguinte forma:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 switch (position) {
    case 0:
@@ -384,9 +385,9 @@ switch (position) {
        return "UBS";
 }
 ````
-Comportamento default (nothing to do):
+* Comportamento default (nothing to do):
 
-**Example:**
+**Exemplo:**
 ```Java
 switch (item.getItemId()) {
    case R.id.action_settings:
@@ -402,9 +403,9 @@ switch (item.getItemId()) {
 ````
 <a name="head27"></a>
 #### 6.9. Instruções try-catch:
-A instrução try-catch deve ter a seguinte forma:
+<p>A instrução try-catch deve ter a seguinte forma:</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 try {
    medicines = queryMedicine.find();
@@ -414,9 +415,9 @@ try {
    e.printStackTrace();
 }
 ````
-A instrução try-catch pode também ser seguido por, finally, que executa independentemente de haver ou não o bloco try foi concluída com êxito.
+<p>A instrução try-catch pode também ser seguido por, finally, que executa independentemente de haver ou não o bloco try foi concluída com êxito.</p>
 
-**Example:**
+**Exemplo:**
 ```Java
 try {
     statements;
@@ -432,13 +433,13 @@ try {
 
 <a name="head29"></a>
 #### 7.1 Linhas em branco:
-As linhas em branco melhoram a legibilidade desencadeando seções de código que são logicamente relacionados.
-Duas linhas em branco devem sempre ser utilizadas nas seguintes circunstâncias:
+<p>As linhas em branco melhoram a legibilidade desencadeando seções de código que são logicamente relacionados.
+Duas linhas em branco devem sempre ser utilizadas nas seguintes circunstâncias:</p>
 
 * Entre seções de um arquivo de origem
 * Entre as definições de classe e de interface
 
-Uma linha em branco deve sempre ser utilizada nas seguintes circunstâncias:
+<p>Uma linha em branco deve sempre ser utilizada nas seguintes circunstâncias:</p>
 
 * Entre os métodos
 * Entre as variáveis locais em um método e em sua primeira declaração
@@ -447,11 +448,11 @@ Uma linha em branco deve sempre ser utilizada nas seguintes circunstâncias:
 
 <a name="head30"></a>
 #### 7.2 Espaços em Branco:
-Os espaços em branco deve ser usado nos seguintes casos:
+<p>Os espaços em branco deve ser usado nos seguintes casos:</p>
 
-Uma palavra-chave, seguido por um parêntesis devem ser separados por um espaço. Exemplo:
+* Uma palavra-chave, seguido por um parêntesis devem ser separados por um espaço.
 
-**Example:**
+**Exemplo:**
 ```Java
 for (int i = 0; i < filterList.size(); i++) {
 ...   
@@ -461,7 +462,7 @@ for (int i = 0; i < filterList.size(); i++) {
 * Um espaço em branco deve aparecer após vírgulas na lista de argumentos.
 * Todos os operadores binários, exceto “.” devem ser separadas dos seus operandos por espaços. Os espaços em branco nunca devem separar operadores, incremento ("++") e decremento ("--") de seus operandos. Exemplo:
 
-**Example:**
+**Exemplo:**
 ```Java
 a += c + d;
 a = (a + b) / (c * d);
