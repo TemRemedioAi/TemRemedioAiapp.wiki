@@ -55,19 +55,19 @@ Cada arquivo de origem Java contém uma única classe pública ou interface. Qua
 
 <a name="head5"></a>
 #### 3.1.1 Começando Comentários:
-Todos os arquivos de origem deve começar com um comentário c-style que lista o nome da classe, informações sobre a versão, a data e o aviso de direitos autorais:
+Todos os arquivos de origem deve começar com um comentário usando "//" que lista o nome da classe, informações sobre a versão, a data e o aviso de direitos autorais:
 
 **Example:**
 ```Java
-/*
- * Classname
- * 
- * Version information
- *
- * Date
- * 
- * Copyright notice
- */
+//
+// Classname
+// 
+// Version information
+// 
+// Date
+//
+// Copyright notice
+//
 ```
 <a name="head6"></a>
 ### 4. Comentários:
