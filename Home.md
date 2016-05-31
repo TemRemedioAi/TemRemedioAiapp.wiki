@@ -50,8 +50,10 @@ DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
 :--------------------: | :----------------------: | :--------:
 Packages             | O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller; <br /> package com.gppmds.tra.temremdioa.model;
 Classes              | Os nomes de classe devem ser substantivos, em CamelCase com a primeira letra maiúscula. Tente manter seus nomes de classe simples e descritivo. Evite siglas e abreviaturas (a menos que a abreviatura é muito mais usado do que a forma longa). | ParseObject {
-
-
+Interfaces           | Nomes de interface devem ser capitalizados como nomes de classe. | Interface RasterDelegate; <br /> interface de Armazenamento;
+Methods | Os métodos devem ser verbos, em camelCase com a  primeira letra minúscula. | getMedicineSESCode();<br /> setMedicineSESCode();
+Variables | Exceto para as variáveis, todas as instâncias, classe e constantes de classe estão em camelCase com uma primeira letra minúscula. Os nomes das variáveis ​​não devem começar com sublinhado _ ou sinal de dólar $. O nome das variáveis ​​deve ser curto, mas significativo. Os nomes comuns para variáveis ​​temporárias são i, j, k, m, n para inteiros; c, d, e para caracteres. | int finalHeight; <br /> int i; <br /> CardListAdapterMedicine adapter; <br />List<Medicine> filterList;
+Constants | Os nomes de variáveis declaradas constantes de classe e de constantes ANSI devem ser todas as letras maiúsculas, com palavras separadas por sublinhados ("_"). | static final int static final int MIN_WIDTH = 4; <br /> static final int MAX_WIDTH = 999; <br /> static final int GET_THE_CPU = 1;
 
 <a name="head2"></a>
 ### 2. INDENTAÇÃO:
