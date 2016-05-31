@@ -47,9 +47,8 @@
 Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-os mais fáceis de ler. Eles também podem dar informação sobre a função de identificador, por exemplo, quando quer se tratar de uma constante, pacote, ou classe que podem ser úteis para a compreensão do código.
 
 DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
--------------------- | ---------------------- | --------
-Packages             |
-O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller;
+:--------------------: | :----------------------: | :--------:
+Packages             | O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller;
 
 package com.gppmds.tra.temremdioa.model;
 
