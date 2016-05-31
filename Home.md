@@ -48,9 +48,7 @@ Convenções de nomenclatura tornam os programas mais compreensíveis, tornando-
 
 DENTIFICAÇÃO DE TIPO | REGRAS DE NOMENCLATURA | EXEMPLOS
 :--------------------: | :----------------------: | :--------:
-Packages             | O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller;
-
-package com.gppmds.tra.temremdioa.model;
+Packages             | O prefixo do nome de um pacote único é sempre escrito em letras ASCII todas minúsculas e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, ou um dos Inglês códigos de duas letras identificar os países, conforme especificado na norma ISO 3166 de 1981. | package com.gppmds.tra.temremdioa.controller; <br /> package com.gppmds.tra.temremdioa.model;
 Classes              | Os nomes de classe devem ser substantivos, em CamelCase com a primeira letra maiúscula. Tente manter seus nomes de classe simples e descritivo. Evite siglas e abreviaturas (a menos que a abreviatura é muito mais usado do que a forma longa). | ParseObject {
 
 
