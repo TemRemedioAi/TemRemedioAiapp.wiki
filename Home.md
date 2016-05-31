@@ -13,6 +13,8 @@
 1. [Convenções de nomenclatura](#head1)
 2. [Indentação](#head2)
 3. [Organização dos arquivos](#head3)
+ 3.1 [Arquivos de origem Java] (#head3.1)
+ 3.1.1 [Começando Comentários] (#head3.1.1)
 4. [Comentários](#head4)
 5. [Declarações](#head5)
 6. [Instruções](#head6)
@@ -44,7 +46,7 @@
 * Arquivos de comprimento superior a 2000 linhas são complicados e devem ser evitados.
 
 <a name="head3.1"></a>
-### 3.1 Arquivos de origem Java:
+## 3.1 Arquivos de origem Java:
 ###### [Summary](#summary3.1)
 
 <a name="head4"></a>
