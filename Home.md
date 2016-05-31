@@ -46,8 +46,12 @@
 * Arquivos de comprimento superior a 2000 linhas são complicados e devem ser evitados.
 
 <a name="head3.1"></a>
-## 3.1 Arquivos de origem Java:
+#### 3.1 Arquivos de origem Java:
 ###### [Summary](#summary3.1)
+
+<a name="head3.1.1"></a>
+#### 3.1.1 Começando Comentários:
+###### [Summary](#summary3.1.1)
 
 <a name="head4"></a>
 ### 4. Comentários:
