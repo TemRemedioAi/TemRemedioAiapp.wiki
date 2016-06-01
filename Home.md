@@ -154,9 +154,9 @@ mapFragment.getMapAsync(this);
 **Exemplo:**
 ```Java
 if (a == 2) {
-    return TRUE;            /* special case */
+    return TRUE;            // special case
 } else {
-    return isPrime(a);      /* works only for odd a */
+    return isPrime(a);      // works only for odd 
 }
 ```
 <a name="head11"></a>
@@ -271,7 +271,7 @@ public class AboutActivity extends AppCompatActivity {
 **Exemplo:**
 ```Java
 argv ++;             // correto
-argc--;             // correto
+argc--;              // correto
 argv ++; argc--;     // EVITAR!
 ````
 
