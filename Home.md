@@ -338,7 +338,7 @@ if (expandLayout.getVisibility() == View.GONE) {
 if(filter == null) {
    filter = new FilterSearchMedicine(filterDataMedicine, this );
 } else {
-   /* Nothing to do */
+   // Nothing to do
 }
 ````
 <a name="head23"></a>
@@ -397,7 +397,7 @@ switch (item.getItemId()) {
        Intent aboutActivity = new Intent(this, AboutActivity.class);
        startActivity(aboutActivity);
    default:
-       /* Nothing to do */
+       // Nothing to do 
        break;
 }
 ````
